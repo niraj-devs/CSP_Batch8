@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Blood Banks — YourDrop</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+</head>
+<body data-page="banks">
+    <header id="hdr"></header>
+    <main>
+        <section class="sec">
+            <div class="wrap">
+                <h1>Find a Blood Bank Near You.</h1>
+                <p>Explore blood bank contact information and reach out directly to confirm current blood availability.</p>
+
+                <div class="warn">
+                    <b>For urgent blood requirements, contact a licensed blood bank or hospital directly. If someone is experiencing a life-threatening emergency, contact local emergency services immediately.</b>
+                </div>
+
+                <p class="note">Chittoor contact details are listed with their sources. Call ahead to confirm current services and availability; live stock is not displayed here.</p>
+
+                <form id="sf" class="filters">
+                    <label>Blood bank name
+                        <input id="bn">
+                    </label>
+                    <label>City or locality
+                        <input id="bc">
+                    </label>
+                    <button class="btn">Search</button>
+                </form>
+
+                <div class="grid g3" id="res"></div>
+                <p class="note">For the latest registered blood centres and availability, visit <a href="https://eraktkosh.mohfw.gov.in/" target="_blank" rel="noopener">e-RaktKosh</a> and select Andhra Pradesh.</p>
+            </div>
+        </section>
+    </main>
+    <footer id="ftr"></footer>
+</body>
+</html>

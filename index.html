@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Home — YourDrop</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+</head>
+<body data-page="home">
+    <header id="hdr"></header>
+    <main>
+        <section class="hero">
+            <div class="wrap two">
+                <div>
+                    <p class="eyebrow">COMMUNITY • CARE • CONNECTION</p>
+                    <h1>Your Blood Group Could Be Someone's Hope.</h1>
+                    <p>In an emergency, knowing where to turn matters. YourDrop helps you keep blood group information organized, connect with potential donors, and discover nearby blood banks.</p>
+                    <p>
+                        <a class="btn" href="find-donors.html">Find a Blood Donor</a>
+                        <a class="btn ghost" href="blood-banks.html">Explore Blood Banks</a>
+                    </p>
+                    <p class="note">Built for our community. Inspired by the power of helping one another.</p>
+                </div>
+                <svg viewBox="0 0 300 300" role="img" aria-label="Blood drop illustration with a heart">
+                    <circle cx="150" cy="160" r="125" fill="var(--blush)"/>
+                    <path d="M150 40S70 140 70 190a80 80 0 00160 0C230 140 150 40 150 40z" fill="var(--p)"/>
+                    <path d="M150 235s-35-22-35-46a19 19 0 0135-9 19 19 0 0135 9c0 24-35 46-35 46z" fill="#fff"/>
+                </svg>
+            </div>
+        </section>
+
+        <section class="sec">
+            <div class="wrap emergency-panel">
+                <div>
+                    <p class="eyebrow">NEED HELP NOW?</p>
+                    <h2>Keep these numbers close.</h2>
+                    <p class="note">For police, fire or any life-threatening emergency, call 112. For an ambulance in Andhra Pradesh, call 108.</p>
+                </div>
+                <div class="emergency-actions">
+                    <a class="emergency-number" href="tel:112"><span>All emergencies</span><strong>112</strong></a>
+                    <a class="emergency-number" href="tel:108"><span>Ambulance · Andhra Pradesh</span><strong>108</strong></a>
+                </div>
+                <a class="source-link" href="https://112.gov.in/" target="_blank" rel="noopener">Official 112 emergency service</a>
+            </div>
+        </section>
+
+        <section class="sec alt consult-section" aria-labelledby="consult-title">
+            <div class="wrap">
+                <div class="consult-intro">
+                    <p class="eyebrow">PERSON-TO-PERSON SUPPORT</p>
+                    <h2 id="consult-title">Talk with a local health professional.</h2>
+                    <p class="note">For health questions, contact a qualified clinician or your local ASHA worker. This website does not provide medical consultations.</p>
+                </div>
+                <div class="consult-grid">
+                    <article class="consult-card doctor-card">
+                        <span class="consult-label">GOVERNMENT HOSPITAL</span>
+                        <h3>Speak with a doctor</h3>
+                        <p>Visit the Government District Headquarters Hospital in Chittoor and ask for the appropriate outpatient department.</p>
+                        <p class="note">District Government Headquarters Hospital Campus, Chittoor, Andhra Pradesh 517001. Call ahead or check directions before travelling.</p>
+                        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Government+District+Headquarters+Hospital+Chittoor+Andhra+Pradesh" target="_blank" rel="noopener">Directions to government hospital</a>
+                    </article>
+                    <article class="consult-card asha-card">
+                        <span class="consult-label">COMMUNITY HEALTH SUPPORT</span>
+                        <h3>Find your local ASHA worker</h3>
+                        <p>ASHA workers support their local communities. Ask at your nearest Primary Health Centre or village/ward health office to reach the ASHA worker for your area.</p>
+                        <p class="note">We do not publish an unverified personal number. For urgent symptoms, contact a hospital or call 112.</p>
+                        <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Primary+Health+Centre+Chittoor+Andhra+Pradesh" target="_blank" rel="noopener">Find a nearby health centre</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="sec">
+            <div class="wrap">
+                <h2 class="center">How Can We Help Today?</h2>
+                <div class="grid g3">
+                    <div class="card">
+                        <h3>Find a Donor</h3>
+                        <p>Looking for a particular blood group? Explore available donor listings and find people who may be able to help.</p>
+                        <a class="btn" href="find-donors.html">Find Donors</a>
+                    </div>
+                    <div class="card">
+                        <h3>Know Your Circle</h3>
+                        <p>Keep your family's and close friends' blood group information organized in one convenient place.</p>
+                        <a class="btn" href="circle.html">Manage Blood Groups</a>
+                    </div>
+                    <div class="card">
+                        <h3>Find a Blood Bank</h3>
+                        <p>Discover nearby blood banks and access their contact information when you need it.</p>
+                        <a class="btn" href="blood-banks.html">Find Blood Banks</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sec alt">
+            <div class="wrap">
+                <h2 class="center">Sometimes, Being Prepared Makes All the Difference.</h2>
+                <div class="grid g3">
+                    <div class="card">
+                        <h3>Be Prepared</h3>
+                        <p>Knowing your family's blood groups in advance can help reduce confusion when an emergency occurs.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Stay Connected</h3>
+                        <p>A community of willing donors can help people identify potential sources of assistance.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Know Where to Go</h3>
+                        <p>Finding verified blood bank contact information can make it easier to seek professional assistance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sec">
+            <div class="wrap">
+                <h2 class="center">Know the Eight Main Blood Groups.</h2>
+                <div class="grid g4" id="groups"></div>
+                <p class="note center" style="margin-top:1rem">Blood compatibility depends on the blood component and clinical circumstances. Hospitals and qualified professionals must confirm compatibility before transfusion.</p>
+            </div>
+        </section>
+
+        <section class="sec">
+            <div class="wrap">
+                <div class="cta">
+                    <h2>Someone Out There Might Need Your Help.</h2>
+                    <p>Whether you choose to donate, encourage a friend, or help spread awareness, every small step contributes to a more prepared and caring community.</p>
+                    <a class="btn" href="register.html">Become a Potential Donor</a>
+                    <p class="note">Donating is voluntary. Your health and safety always come first.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="sec alt" id="faq">
+            <div class="wrap narrow" style="max-width:760px">
+                <h2>Frequently Asked Questions</h2>
+                <details>
+                    <summary>Why should I know my blood group?</summary>
+                    <p>It saves time and confusion in a medical situation. Hospitals will still test and confirm it.</p>
+                </details>
+                <details>
+                    <summary>How can I register as a potential donor?</summary>
+                    <p>Create an account and tick the donor option on the registration page.</p>
+                </details>
+                <details>
+                    <summary>Can I add my family members' blood groups?</summary>
+                    <p>Yes, in My Blood Circle after logging in. Add someone only with their permission.</p>
+                </details>
+                <details>
+                    <summary>How do I find nearby blood banks?</summary>
+                    <p>Use the Blood Banks page to search by name or locality, then contact them directly.</p>
+                </details>
+                <details>
+                    <summary>Does registering guarantee that blood will be available during an emergency?</summary>
+                    <p>No. YourDrop cannot guarantee blood availability or emergency assistance. In an emergency, contact a licensed blood bank, hospital, or local emergency services.</p>
+                </details>
+            </div>
+        </section>
+    </main>
+    <footer id="ftr"></footer>
+</body>
+</html>

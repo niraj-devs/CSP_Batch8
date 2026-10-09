@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Register — YourDrop</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap"><link rel="stylesheet" href="style.css"><script src="main.js"></script><script src="auth.js" defer></script></head><body data-page="auth"><header id="hdr"></header><main>
+<section class="sec"><div class="wrap narrow"><h1>Be Part of Something That Matters.</h1><p>Join a community that believes a little preparation and a little kindness can go a long way.</p>
+<form data-auth="register" novalidate><label>Full name<input name="name"><span class="err" data-err="name"></span></label>
+<label>Email address<input name="email" type="email"><span class="err" data-err="email"></span></label>
+<label>Password<input name="password" type="password"><span class="err" data-err="password"></span></label>
+<label>Confirm password<input name="confirm" type="password"><span class="err" data-err="confirm"></span></label>
+<label>City or locality<input name="city"><span class="err" data-err="city"></span></label>
+<label class="chk"><input type="checkbox" name="donor"> I would like to register as a potential blood donor.</label>
+<div id="donorFields" hidden class="grid"><label>Blood group<select name="bg"></select><span class="err" data-err="bg"></span></label>
+<label>Contact preference<select name="contact"><option>Through YourDrop request only</option><option>Via blood bank / coordinator</option></select></label>
+<label>General availability<select name="avail"><option>Weekdays</option><option>Weekends</option><option>Anytime</option></select></label></div>
+<label class="chk"><input type="checkbox" name="consent"> I agree to the data-use and privacy terms.</label><span class="err" data-err="consent"></span>
+<button class="btn">Create Account</button></form>
+<p class="note">Preview registration only. Details are not sent and last only for this browser session; please use fictional details.</p></div></section>
+</main><footer id="ftr"></footer></body></html>

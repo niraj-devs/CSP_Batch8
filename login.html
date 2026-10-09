@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Sign In — YourDrop</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+    <script src="auth.js" defer></script>
+</head>
+<body data-page="auth">
+    <header id="hdr"></header>
+    <main>
+        <section class="sec">
+            <div class="wrap narrow auth-panel">
+                <p class="eyebrow">YOURDROP COMMUNITY</p>
+                <h1>Welcome back.</h1>
+                <p>Sign in with your phone or email to continue.</p>
+                <form data-auth="login" novalidate>
+                    <label>Sign in using
+                        <select name="method" id="authMethod">
+                            <option value="phone">Phone number</option>
+                            <option value="email">Email address</option>
+                        </select>
+                    </label>
+                    <label id="identifierLabel">Phone number
+                        <input name="identifier" id="authIdentifier" type="tel" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile number">
+                        <span class="err" data-err="identifier"></span>
+                    </label>
+                    <button class="btn" id="sendCode" type="button">Get a sign-in code</button>
+                    <div id="otpStep" class="otp-step" hidden>
+                        <label>One-time code
+                            <input name="otp" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="6-digit code">
+                            <span class="err" data-err="otp"></span>
+                        </label>
+                        <p id="otpMessage" class="msg" role="status"></p>
+                        <button class="btn" type="submit">Confirm code</button>
+                    </div>
+                </form>
+                <p class="note demo-note">No SMS or email is sent. Please use fictional contact details.</p>
+                <p>New to YourDrop? <a href="register.html">Create an account.</a></p>
+            </div>
+        </section>
+    </main>
+    <footer id="ftr"></footer>
+</body>
+</html>

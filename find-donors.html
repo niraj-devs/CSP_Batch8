@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Find Donors — YourDrop</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+</head>
+<body data-page="donors">
+    <header id="hdr"></header>
+    <main>
+        <section class="sec">
+            <div class="wrap">
+                <h1>Find Someone Who May Be Able to Help.</h1>
+                <p>Search the community directory to discover potential donors. Always confirm availability and eligibility directly through an appropriate, consent-based contact method.</p>
+
+                <p class="tag">Illustrative profiles · no real donor contacts</p>
+
+                <form id="sf" class="filters">
+                    <label>Blood group
+                        <select id="fg"></select>
+                    </label>
+                    <label>City or locality
+                        <input id="fc" placeholder="e.g. Lakeview">
+                    </label>
+                    <label>Availability
+                        <select id="fa">
+                            <option value="">Any</option>
+                            <option value="yes">Open to being contacted</option>
+                            <option value="no">Not available</option>
+                        </select>
+                    </label>
+                    <button class="btn">Search Donors</button>
+                </form>
+
+                <p id="donorMsg" role="status"></p>
+                <div class="grid g3" id="res"></div>
+
+                <div class="warn">Blood compatibility varies by situation and must be confirmed by a qualified medical professional.</div>
+            </div>
+        </section>
+    </main>
+    <footer id="ftr"></footer>
+</body>
+</html>

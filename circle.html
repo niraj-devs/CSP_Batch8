@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My Blood Circle — YourDrop</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap"><link rel="stylesheet" href="style.css"><script src="main.js"></script></head><body data-page="circle"><header id="hdr"></header><main>
+<section class="sec"><div class="wrap"><h1>My Blood Circle</h1><p>Keep the blood group information of your family and close friends organized, so you can find it when needed.</p>
+<p class="warn">The starting entries are fictional. Add another person's information only with their permission. Your changes stay in this browser session and disappear when it ends.</p>
+<div id="app"><form id="pf" class="card"><input type="hidden" name="pid"><div class="filters"><label>Name<input name="pname"></label><label>Relationship<input name="rel"></label><label>Blood group<select name="bg"></select></label><label>Notes (optional)<input name="note"></label><button class="btn">Save person</button></div></form>
+<p id="cMsg" role="status"></p><div class="filters"><label>Search<input id="cq"></label><label>Filter by blood group<select id="cg"></select></label></div>
+<table><thead><tr><th>Name</th><th>Relationship</th><th>Group</th><th>Notes</th><th>Actions</th></tr></thead><tbody id="rows"></tbody></table></div></div></section>
+</main><footer id="ftr"></footer></body></html>
